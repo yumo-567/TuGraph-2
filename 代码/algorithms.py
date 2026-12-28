@@ -1,6 +1,4 @@
 # algorithms.py — Reddit 超链接网络的图算法计算
-# 输出: data/results/pagerank.csv, community.csv, embeddings.csv
-# 用法: python algorithms.py
 import csv
 import random
 from pathlib import Path
