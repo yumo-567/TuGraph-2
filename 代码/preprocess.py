@@ -1,8 +1,4 @@
 # preprocess.py — Reddit 超链接数据集预处理为 TuGraph 导入格式
-# 输入: soc-redditHyperlinks-body.tsv 或 reddit-hyperlinks-title-small.tsv
-# 输出: data/tugraph/subreddit_vertices.csv(点文件)
-#       data/tugraph/hyperlink_edges.csv(边文件,不含 86 维属性以减小体积)
-# 用法: python preprocess.py <输入tsv路径>
 import csv
 import sys
 from pathlib import Path
