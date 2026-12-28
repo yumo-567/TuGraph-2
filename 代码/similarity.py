@@ -1,4 +1,4 @@
-# similarity.py — 用 Node2Vec 嵌入计算社区相似度(嵌入应用示例)
+# similarity.py — 用 Node2Vec 嵌入计算社区相似度
 import csv
 import numpy as np
 from pathlib import Path
