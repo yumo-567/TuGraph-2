@@ -1,5 +1,4 @@
 # writeback.py — 将 PageRank/Louvain/Node2Vec 结果并发写回 TuGraph
-# 用法: python writeback.py
 import csv
 import json
 import time
